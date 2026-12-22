@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.log
+.claude/
+CLAUDE.local.md
+.idea/
+.vscode/
+node_modules/
